@@ -1,0 +1,173 @@
+{
+  "archive": "Untitled (12).zip",
+  "images": [
+    {
+      "output": "assets/images/school.webp",
+      "original": "image 2.png",
+      "archiveIndex": 2,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/crest.webp",
+      "original": "image 3.png",
+      "archiveIndex": 7,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/origins.webp",
+      "original": "Rectangle 13.png",
+      "archiveIndex": 37,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/sacrifice.webp",
+      "original": "Rectangle 16.png",
+      "archiveIndex": 38,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/fortress.webp",
+      "original": "Rectangle 25.png",
+      "archiveIndex": 91,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/border.webp",
+      "original": "Снимок экрана — 2026-12-24 в 05.10.14 2.png",
+      "archiveIndex": 194,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/land.webp",
+      "original": "Rectangle 37.png",
+      "archiveIndex": 116,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/center.webp",
+      "original": "Rectangle 43.png",
+      "archiveIndex": 129,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/labor.webp",
+      "original": "Rectangle 49.png",
+      "archiveIndex": 142,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/bell.webp",
+      "original": "Rectangle 55.png",
+      "archiveIndex": 155,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/search.webp",
+      "original": "Rectangle 67.png",
+      "archiveIndex": 181,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/anniversary.webp",
+      "original": "Rectangle 61.png",
+      "archiveIndex": 168,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/skrobot.webp",
+      "original": "Rectangle 75.png",
+      "archiveIndex": 52,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/rasskazova.webp",
+      "original": "Rectangle 80.png",
+      "archiveIndex": 66,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/pugovkin.webp",
+      "original": "Rectangle 85.png",
+      "archiveIndex": 76,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    },
+    {
+      "output": "assets/images/author.webp",
+      "original": "image 20.png",
+      "archiveIndex": 195,
+      "conversion": "WebP quality 90, max 1200px; composition preserved"
+    }
+  ],
+  "textLayers": [
+    {
+      "id": "origins",
+      "archiveIndex": 36,
+      "original": "     История земли, на которой сегодня расположено Городище, уходит корнями в Средневековье. Задолго до появления современного нас.png"
+    },
+    {
+      "id": "sacrifice",
+      "archiveIndex": 84,
+      "original": "    К концу XV века древняя Кашира приобрела важное стратегическое значение. Расположение вблизи Оки делало её частью южного оборони.png"
+    },
+    {
+      "id": "fortress",
+      "archiveIndex": 97,
+      "original": "    В первой половине XVI века Кашира занимала важное место в системе обороны Московского государства. Через южные земли проходили пу.png"
+    },
+    {
+      "id": "border",
+      "archiveIndex": 109,
+      "original": "Во второй половине XVI века древняя Кашира оставалась одним из городов южного пограничья Русского государства. Несмотря на наличие креп.png"
+    },
+    {
+      "id": "land",
+      "archiveIndex": 122,
+      "original": "    В 1931 году в Городище был организован одноимённый совхоз. Первоначальная площадь его земель составляла 763 гектара. Создание госуд.png"
+    },
+    {
+      "id": "center",
+      "archiveIndex": 135,
+      "original": "В середине XX века в истории Городища произошло важное административное событие. 14 июня 1954 года центр Хочемского сельского совета был п.png"
+    },
+    {
+      "id": "labor",
+      "archiveIndex": 148,
+      "original": "Великая Отечественная война стала тяжёлым испытанием для жителей Городища и окрестных деревень. Пока мужчины уходили на фронт, значит.png"
+    },
+    {
+      "id": "bell",
+      "archiveIndex": 161,
+      "original": "1 сентября 1967 года в деревне Городище открылась новая восьмилетняя школа-интернат. Её появление стало важным событием в жизни не только.png"
+    },
+    {
+      "id": "search",
+      "archiveIndex": 174,
+      "original": "В сентябре 2004 года учащиеся Городищенской школы отправились на экскурсию в окрестности деревни Батайки. От местных жителей ребята узн.png"
+    },
+    {
+      "id": "anniversary",
+      "archiveIndex": 187,
+      "original": "10 июня 2017 года жители Городища отметили 390-летие своей деревни. Юбилей стал поводом обратиться к истории малой родины, вспомнить достиж.png"
+    },
+    {
+      "id": "skrobot",
+      "archiveIndex": 51,
+      "original": "Николай Иванович Скробот — участник Великой Отечественной войны, педагог, чья трудовая биография связана с историей образования Ступ.png"
+    },
+    {
+      "id": "rasskazova",
+      "archiveIndex": 64,
+      "original": "Война вошла в жизнь Зинаиды Александровны Рассказовой сразу после школьного выпускного бала. 22 июня 1941 года, когда перед вчерашними вы.png"
+    },
+    {
+      "id": "pugovkin",
+      "archiveIndex": 75,
+      "original": "Иван Терентьевич Пуговкин — ветеран Великой Отечественной войны, учитель математики и один из педагогов, стоявших у истоков Городищен.png"
+    },
+    {
+      "id": "author",
+      "archiveIndex": 65,
+      "original": "Екатерина Юрьевна Локтева — педагог дополнительного образования, автор образовательных программ и методических разработок. Её профе.png"
+    }
+  ]
+}

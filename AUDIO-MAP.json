@@ -1,0 +1,102 @@
+[
+  {
+    "card": "origins",
+    "title": "У истоков древней Каширы",
+    "audio": "assets/audio/1.mp3",
+    "originalFile": "1_Озвучка.mp3",
+    "durationSeconds": 89.2,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "sacrifice",
+    "title": "Город, принесённый в жертву",
+    "audio": "assets/audio/2.mp3",
+    "originalFile": "2_Озвучка.mp3",
+    "durationSeconds": 95.4,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "fortress",
+    "title": "Крепость на берегу Оки",
+    "audio": "assets/audio/3.mp3",
+    "originalFile": "3_Озвучка.mp3",
+    "durationSeconds": 78.8,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "border",
+    "title": "На границе опасности",
+    "audio": "assets/audio/4.mp3",
+    "originalFile": "4_Озвучка.mp3",
+    "durationSeconds": 82.52,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "land",
+    "title": "Земля, ставшая судьбой",
+    "audio": "assets/audio/5.mp3",
+    "originalFile": "5_Озвучка.mp3",
+    "durationSeconds": 83.12,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "center",
+    "title": "Городище становится центром",
+    "audio": "assets/audio/7.mp3",
+    "originalFile": "7_Озвучка.mp3",
+    "durationSeconds": 84.48,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "labor",
+    "title": "Подвиг мирного труда",
+    "audio": "assets/audio/6.mp3",
+    "originalFile": "6_Озвучка.mp3",
+    "durationSeconds": 82.08,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "bell",
+    "title": "Первый звонок",
+    "audio": "assets/audio/8.mp3",
+    "originalFile": "8_Озвучка.mp3",
+    "durationSeconds": 85.48,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "search",
+    "title": "По следам войны",
+    "audio": "assets/audio/9.mp3",
+    "originalFile": "9_Озвучка.mp3",
+    "durationSeconds": 77.88,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  },
+  {
+    "card": "anniversary",
+    "title": "390 лет родной земле",
+    "audio": "assets/audio/10.mp3",
+    "originalFile": "10_Озвучка.mp3",
+    "durationSeconds": 80.72,
+    "originalIdentical": true,
+    "decodeOK": true,
+    "matchingMethod": "Recognized first 18 seconds; topic matched to original card opening. ASR is evidence for topic, not a historical source."
+  }
+]
